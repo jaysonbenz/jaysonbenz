@@ -15,11 +15,8 @@
 </div>
 
 <p align="center">
-  <img width="520" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=jaysonbenz&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github&custom_title=stats" />
-</p>
-
-<p align="center">
-  <img width="520" alt="Streak" src="https://streak-stats.demolab.com?user=jaysonbenz&hide_border=true&disable_animations=true&background=0D0D0D&stroke=22D3EE&ring=22D3EE&fire=A78BFA&currStreakNum=FFFFFF&currStreakLabel=22D3EE&sideNums=FFFFFF&sideLabels=94A3B8&dates=64748B" />
+  <img width="390" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=jaysonbenz&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github&custom_title=stats" />
+  <img width="390" alt="Streak" src="https://streak-stats.demolab.com?user=jaysonbenz&hide_border=true&disable_animations=true&background=0D0D0D&stroke=22D3EE&ring=22D3EE&fire=A78BFA&currStreakNum=FFFFFF&currStreakLabel=22D3EE&sideNums=FFFFFF&sideLabels=94A3B8&dates=64748B" />
 </p>
 
 <p align="center">
