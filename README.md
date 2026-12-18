@@ -11,7 +11,7 @@
 </p>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/jaysonbenz/jaysonbenz/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/jaysonbenz/jaysonbenz/main/assets/divider.png" width="60%" alt="" />
 </div>
 
 <p align="center">
