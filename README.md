@@ -1,10 +1,10 @@
-﻿<div align="center">
+<div align="center">
   <img src="https://raw.githubusercontent.com/jaysonbenz/jaysonbenz/main/assets/night.jpg" width="100%" alt="moonlit night" />
 </div>
 
-<h1 align="center">рќ’‹рќ’‚рќ’љрќ’”рќ’ђрќ’Џ</h1>
+<h1 align="center">𝒋𝒂𝒚𝒔𝒐𝒏</h1>
 
-<p align="center"><em>рќ‘Ђрќ‘¦ рќ‘Џрќ‘њрќ‘‘рќ‘¦ рќ‘–рќ‘  рќ‘™рќ‘–рќ‘“рќ‘’рќ‘™рќ‘’рќ‘ рќ‘ , рќ‘“рќ‘њрќ‘ўрќ‘›рќ‘‘ рќ‘Ћрќ‘љрќ‘њрќ‘›рќ‘” рќ‘Ўв„Ћрќ‘’ рќ‘“рќ‘™рќ‘њрќ‘¤рќ‘’рќ‘џрќ‘ </em></p>
+<p align="center"><em>𝑀𝑦 𝑏𝑜𝑑𝑦 𝑖𝑠 𝑙𝑖𝑓𝑒𝑙𝑒𝑠𝑠, 𝑓𝑜𝑢𝑛𝑑 𝑎𝑚𝑜𝑛𝑔 𝑡ℎ𝑒 𝑓𝑙𝑜𝑤𝑒𝑟𝑠</em></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=rust,cs,dotnet,python,linux,lua" alt="Rust, C#, .NET, Python, Linux, Luau" />
