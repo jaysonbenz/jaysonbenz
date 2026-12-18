@@ -4,7 +4,7 @@
 
 <h1 align="center">𝒋𝒂𝒚𝒔𝒐𝒏</h1>
 
-<p align="center"><em>𝓘'𝓵𝓵 𝓬𝓸𝓶𝓮 𝓽𝓸 𝔂𝓸𝓾 𝓲𝓷 𝔂𝓸𝓾𝓻 𝓸𝔀𝓷 𝓭𝓻𝓮𝓪𝓶𝓼.</em></p>
+<p align="center"><em>𝑀𝑦 𝑏𝑜𝑑𝑦 𝑖𝑠 𝑙𝑖𝑓𝑒𝑙𝑒𝑠𝑠, 𝑓𝑜𝑢𝑛𝑑 𝑎𝑚𝑜𝑛𝑔 𝑡ℎ𝑒 𝑓𝑙𝑜𝑤𝑒𝑟𝑠</em></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=rust,cs,dotnet,python,linux,lua" alt="Rust, C#, .NET, Python, Linux, Luau" />
