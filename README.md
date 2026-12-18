@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/jaysonbenz/jaysonbenz/main/assets/banner.jpg" width="100%" alt="banner" />
+  <img src="https://raw.githubusercontent.com/jaysonbenz/jaysonbenz/main/assets/banner.jpg" width="100%" alt="moonlit night" />
 </div>
 
 <h1 align="center">𝒋𝒂𝒚𝒔𝒐𝒏</h1>
@@ -7,13 +7,20 @@
 <p align="center"><em>𝓘'𝓵𝓵 𝓬𝓸𝓶𝓮 𝓽𝓸 𝔂𝓸𝓾 𝓲𝓷 𝔂𝓸𝓾𝓻 𝓸𝔀𝓷 𝓭𝓻𝓮𝓪𝓶𝓼.</em></p>
 
 <p align="center">
-  <code>C#</code> · <code>.NET 8</code> · <code>Luau</code> · <code>TypeScript</code> · <code>Docker</code> · <code>PostgreSQL</code> · <code>Linux</code>
+  <img src="https://skillicons.dev/icons?i=rust,cs,dotnet,python,linux,lua" alt="Rust, C#, .NET, Python, Linux, Luau" />
 </p>
 
-<hr/>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/jaysonbenz/jaysonbenz/main/assets/divider.svg" width="100%" alt="" />
+</div>
+
+<p align="center">
+  <img height="160" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=jaysonbenz&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D0D0D&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github&custom_title=stats" />
+  <img height="160" alt="Streak" src="https://streak-stats.demolab.com?user=jaysonbenz&hide_border=true&background=0D0D0D&stroke=22D3EE&ring=22D3EE&fire=A78BFA&currStreakNum=FFFFFF&currStreakLabel=22D3EE&sideNums=FFFFFF&sideLabels=94A3B8&dates=64748B" />
+</p>
 
 <p align="center">
   <a href="https://github.com/jaysonbenz">
-    <img alt="profile views" src="https://komarev.com/ghpvc/?username=jaysonbenz&style=flat-square&color=1a1a1a&labelColor=000000&label=views" />
+    <img alt="profile views" src="https://komarev.com/ghpvc/?username=jaysonbenz&style=flat-square&color=22D3EE&labelColor=0D0D0D&label=views" />
   </a>
 </p>
