@@ -1,19 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="14" viewBox="0 0 1400 14" role="presentation">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="20" viewBox="0 0 1400 20" role="presentation">
   <defs>
     <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
-      <stop offset="0.18" stop-color="#22d3ee" stop-opacity="0.55"/>
+      <stop offset="0.15" stop-color="#22d3ee" stop-opacity="0.7"/>
       <stop offset="0.5" stop-color="#a78bfa" stop-opacity="1"/>
-      <stop offset="0.82" stop-color="#22d3ee" stop-opacity="0.55"/>
+      <stop offset="0.85" stop-color="#22d3ee" stop-opacity="0.7"/>
       <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
     </linearGradient>
-    <filter id="glow" x="-10%" y="-400%" width="120%" height="900%">
-      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+    <linearGradient id="halo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#a78bfa" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-600%" width="120%" height="1300%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
   </defs>
-  <rect x="0" y="6" width="1400" height="2" fill="url(#line)" filter="url(#glow)"/>
+  <rect x="0" y="6" width="1400" height="8" fill="url(#halo)"/>
+  <rect x="0" y="9" width="1400" height="2" fill="url(#line)" filter="url(#glow)"/>
 </svg>
